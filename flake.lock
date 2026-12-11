@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796819920,
-        "narHash": "sha256-4UkTqEpy3cpOtTr49av04W9JNhE/rD1P4H+PybjnHZY=",
+        "lastModified": 1797009640,
+        "narHash": "sha256-3jbA3v7m7aqz5elVPzOJExLTrWJLvTkOHFQhd78FIe4=",
         "owner": "mitos-editor",
         "repo": "mitos",
-        "rev": "b572ae79bb08511fa22d1c7f51e7da7debcf06b9",
+        "rev": "d193f509023f35608f1d94256ac0e11111da48fd",
         "type": "github"
       },
       "original": {
@@ -23,11 +23,11 @@
     "neovim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796830362,
-        "narHash": "sha256-/97Q7j+69PkA/svaKbK6eDC91LsbwBSYcPkpcQokBNI=",
+        "lastModified": 1797011847,
+        "narHash": "sha256-asP9/Ce5FrSFMEgSgXT/C/RPZqq5oIrQpdZDvyFyYPE=",
         "owner": "neovim",
         "repo": "neovim",
-        "rev": "9354b9dffb27f8879ae6e2489c3467c1e5189d20",
+        "rev": "d7178fb4939f128d9d62b08e347a1c290277a64f",
         "type": "github"
       },
       "original": {
